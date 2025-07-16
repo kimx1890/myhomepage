@@ -1,0 +1,730 @@
+/* 기본 스타일 초기화 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* 기본 폰트 설정 */
+body {
+    font-family: 'NexonLv1Gothic', sans-serif;
+}
+
+/* 헤더 스타일링 */
+.header {
+    /* 배경색을 흰색으로 설정 */
+    background-color: white;
+    /* 그림자 효과 추가로 구분감 생성 */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    /* 헤더 내용을 가로로 정렬 */
+    display: flex;
+    /* 세로 중앙 정렬 */
+    align-items: center;
+    /* 요소들 사이 간격 조절 */
+    justify-content: space-between;
+    /* 여백 설정 */
+    padding: 1rem 2rem;
+    /* 내부 요소 간격 */
+    gap: 10px;
+}
+
+/* 헤더 왼쪽 섹션 (로고 + 브랜드명) */
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* 로고 이미지 크기 조절 */
+.logo {
+    height: 40px;
+    width: auto;
+}
+
+/* 브랜드 이름 스타일링 */
+.brand-name {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+/* 네비게이션 메뉴 스타일링 */
+.nav-list {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+}
+
+.nav-list a {
+    text-decoration: none;
+    color: #333;
+    font-size: 1rem;
+    transition: color 0.3s;
+}
+
+.nav-list a:hover {
+    color: #666;
+}
+
+/* 로그인 버튼 스타일링 */
+.login-button {
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 25px;
+    padding: 0.5rem 1.5rem;
+    cursor: pointer;
+    font-family: 'NexonLv1Gothic', sans-serif;
+    transition: all 0.3s;
+}
+
+.login-button:hover {
+    background-color: #f5f5f5;
+}
+
+/* 히어로 섹션 스타일링 */
+.hero {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+}
+
+/* 캐러셀 컨테이너 */
+.carousel {
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+
+/* 슬라이드 스타일링 */
+.slide {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    transition: opacity 0.5s ease-in-out;
+}
+
+.slide.active {
+    opacity: 1;
+}
+
+/* 슬라이드 이미지 */
+.slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* 슬라이드 내용 */
+.slide-content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: white;
+    width: 80%;
+    /* 텍스트 그림자 효과 */
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+/* 브랜드 타이틀 */
+.brand-title {
+    font-size: 3.5rem;
+    margin-bottom: 1rem;
+}
+
+/* 슬라이드 제목 */
+.slide-content h3 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+/* 슬라이드 설명 */
+.slide-content p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+}
+
+/* 구매하기 버튼 */
+.cta-button {
+    display: inline-block;
+    padding: 1rem 2rem;
+    background-color: white;
+    color: black;
+    text-decoration: none;
+    border-radius: 30px;
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+}
+
+.cta-button:hover {
+    background-color: rgba(255, 255, 255, 0.9);
+    transform: translateY(-2px);
+}
+
+/* 캐러셀 네비게이션 버튼 */
+.carousel-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(255, 255, 255, 0.3);
+    color: white;
+    border: none;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    font-size: 24px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    /* 그림자 효과로 버튼 구분감 추가 */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.carousel-btn:hover {
+    background-color: rgba(255, 255, 255, 0.5);
+}
+
+.carousel-btn.prev {
+    left: 20px;
+}
+
+.carousel-btn.next {
+    right: 20px;
+}
+
+/* 제품 섹션 스타일링 */
+.products {
+    padding: 2rem 0;
+    background-color: #f9f9f9;
+}
+
+/* 매장 대표 이미지 */
+.shop-image {
+    width: 100%;
+    height: 300px;
+    overflow: hidden;
+    margin-bottom: 2rem;
+}
+
+.shop-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* 컨테이너 */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+/* 제품 섹션 타이틀 */
+.product-title {
+    font-size: 2.5rem;
+    color: #000;
+    text-align: center;
+    margin-bottom: 3rem;
+    font-weight: bold;
+}
+
+/* 제품 그리드 */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+    padding: 0 3px;  /* 좌우 여백 3px */
+}
+
+/* 제품 카드 */
+.product-card {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.product-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+/* 제품 내용 */
+.product-content {
+    padding: 1.5rem;
+}
+
+.product-content h3 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    color: #333;
+}
+
+/* 제품 설명 */
+.product-description p {
+    margin-bottom: 0.5rem;
+    line-height: 1.6;
+    color: #666;
+}
+
+/* 더보기 내용 */
+.more-content {
+    display: none;
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 1px solid #eee;
+}
+
+.more-content.active {
+    display: block;
+}
+
+.more-content h4 {
+    margin: 1rem 0;
+    color: #333;
+}
+
+.more-content ul {
+    list-style: none;
+    padding-left: 1rem;
+}
+
+.more-content li {
+    margin-bottom: 0.5rem;
+    color: #666;
+}
+
+/* 더보기 버튼 */
+.more-btn {
+    display: block;
+    width: 100%;
+    padding: 0.8rem;
+    margin-top: 1rem;
+    background: none;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    color: #666;
+    cursor: pointer;
+    font-family: 'NexonLv1Gothic', sans-serif;
+    transition: all 0.3s ease;
+}
+
+.more-btn:hover {
+    background: #f5f5f5;
+}
+
+/* 리뷰(고객후기) 섹션 스타일 */
+.reviews {
+    padding: 2rem 0;
+    background: #fff;
+}
+
+/* 리뷰 섹션 제목 */
+.review-title {
+    font-size: 2.2rem;
+    color: #222;
+    text-align: center;
+    margin-bottom: 2.5rem;
+    font-weight: bold;
+}
+
+/* 리뷰 그리드(3x2) */
+.review-grid {
+    display: grid; /* 박스들을 격자(그리드)로 배치해요 */
+    grid-template-columns: repeat(3, 1fr); /* 가로로 3개씩 */
+    gap: 2rem; /* 박스 사이 간격 */
+    justify-items: center; /* 가운데 정렬 */
+}
+
+/* 각 리뷰 카드(박스) */
+.review-card {
+    background: #f8f8f8; /* 연한 회색 배경 */
+    border-radius: 12px; /* 모서리 둥글게 */
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08); /* 그림자 효과 */
+    padding: 2rem 1.2rem;
+    text-align: center; /* 글씨 가운데 정렬 */
+    width: 100%;
+    max-width: 320px;
+    min-height: 340px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* 사장님 사진 */
+.review-img {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%; /* 동그랗게 */
+    object-fit: cover;
+    margin-bottom: 1rem;
+    border: 2px solid #eee;
+}
+
+/* 별점 */
+.review-stars {
+    color: #FFD600; /* 노란색 */
+    font-size: 1.3rem;
+    margin-bottom: 1rem;
+    letter-spacing: 2px;
+}
+
+/* 후기 텍스트 */
+.review-text {
+    color: #444;
+    font-size: 1.05rem;
+    margin-bottom: 1.2rem;
+    line-height: 1.7;
+    word-break: keep-all;
+}
+
+/* 사장님 이름/직업 */
+.reviewer {
+    color: #888;
+    font-size: 0.98rem;
+    margin-top: auto;
+    font-style: italic;
+}
+
+/* 반응형: 태블릿 이하에서 2x3, 모바일에서 1x6 */
+@media (max-width: 900px) {
+    .review-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+@media (max-width: 600px) {
+    .review-grid {
+        grid-template-columns: 1fr;
+    }
+    .review-card {
+        max-width: 100%;
+        min-height: 0;
+    }
+    .review-title {
+        font-size: 1.5rem;
+    }
+}
+
+/* 반응형 디자인 */
+@media (max-width: 768px) {
+    .header {
+        /* 모바일에서는 패딩 줄임 */
+        padding: 1rem;
+    }
+
+    .brand-name {
+        /* 모바일에서는 글자 크기 줄임 */
+        font-size: 1.2rem;
+    }
+
+    .nav-list {
+        gap: 1rem;
+    }
+
+    .brand-title {
+        font-size: 2.5rem;
+    }
+
+    .slide-content h3 {
+        font-size: 1.8rem;
+    }
+
+    .slide-content p {
+        font-size: 1rem;
+    }
+
+    .carousel-btn {
+        width: 40px;
+        height: 40px;
+        font-size: 20px;
+    }
+
+    .product-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    .product-title {
+        font-size: 2rem;
+    }
+
+    .shop-image {
+        height: 200px;
+    }
+}
+
+@media (max-width: 576px) {
+    .header {
+        /* 매우 작은 화면에서는 세로로 배치 */
+        flex-direction: column;
+        padding: 0.5rem;
+    }
+
+    .nav-list {
+        margin: 1rem 0;
+    }
+
+    .header-right {
+        margin-top: 0.5rem;
+    }
+
+    .brand-title {
+        font-size: 2rem;
+    }
+
+    .slide-content h3 {
+        font-size: 1.5rem;
+    }
+
+    .slide-content p {
+        font-size: 0.9rem;
+    }
+
+    .cta-button {
+        padding: 0.8rem 1.6rem;
+        font-size: 1rem;
+    }
+
+    .product-title {
+        font-size: 1.8rem;
+    }
+
+    .product-content {
+        padding: 1rem;
+    }
+
+    .product-content h3 {
+        font-size: 1.3rem;
+    }
+} 
+
+/* 사장님 인사말(브랜드 히스토리) 섹션 스타일 */
+.greeting {
+    background: #f6f8fa;
+    padding: 2.5rem 0;
+}
+
+/* 인사말 전체를 가로로 나란히 배치 */
+.greeting-flex {
+    display: flex; /* 가로로 나란히 */
+    align-items: flex-start; /* 위쪽 정렬 */
+    gap: 2.5rem; /* 이미지와 글상자 사이 간격 */
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+/* 좌측 이미지 박스 */
+.greeting-img-box {
+    flex: 0 0 180px; /* 고정 너비 */
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+.greeting-img {
+    width: 160px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 16px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+    border: 2px solid #eee;
+}
+
+/* 우측 글상자 */
+.greeting-text-box {
+    flex: 1;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+    padding: 2rem 1.5rem;
+    min-width: 0;
+    position: relative;
+}
+.greeting-title {
+    font-size: 1.7rem;
+    color: #222;
+    font-weight: bold;
+    margin-bottom: 1.2rem;
+}
+
+/* 인사말 본문(4줄/전체) */
+.greeting-message {
+    margin-bottom: 1.5rem;
+    position: relative;
+}
+.greeting-short {
+    /* 처음엔 보이고, 전체보기 누르면 숨겨요 */
+}
+.greeting-full {
+    display: none;
+}
+.greeting-full.active {
+    display: block;
+}
+.greeting-short.hide {
+    display: none;
+}
+
+.greeting-more-btn, .greeting-close-btn {
+    margin-top: 1.2rem;
+    padding: 0.6rem 1.5rem;
+    border: none;
+    border-radius: 6px;
+    background: #222;
+    color: #fff;
+    font-size: 1rem;
+    cursor: pointer;
+    font-family: 'NexonLv1Gothic', sans-serif;
+    transition: background 0.2s;
+    display: inline-block;
+}
+.greeting-more-btn:hover, .greeting-close-btn:hover {
+    background: #444;
+}
+.greeting-close-btn {
+    display: none;
+    margin-left: 1rem;
+    background: #aaa;
+}
+.greeting-close-btn.active {
+    display: inline-block;
+}
+
+/* 고객센터 안내 강조 */
+.greeting-contact {
+    margin-top: 2rem;
+    font-size: 1.15rem;
+    text-align: center;
+    color: #222;
+    font-weight: bold;
+    background: #ffe066;
+    padding: 1rem;
+    border-radius: 8px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+}
+.greeting-contact-strong {
+    color: #d35400;
+    font-size: 1.1em;
+}
+.greeting-contact-phone {
+    color: #007bff;
+    font-size: 1.1em;
+    font-weight: bold;
+}
+
+/* 반응형: 모바일에서는 세로로 쌓기 */
+@media (max-width: 800px) {
+    .greeting-flex {
+        flex-direction: column;
+        align-items: center;
+        gap: 1.5rem;
+    }
+    .greeting-img-box {
+        justify-content: center;
+        width: 100%;
+    }
+    .greeting-img {
+        width: 120px;
+        height: 150px;
+    }
+    .greeting-text-box {
+        padding: 1.2rem 0.7rem;
+    }
+}
+@media (max-width: 500px) {
+    .greeting-title {
+        font-size: 1.2rem;
+    }
+    .greeting-contact {
+        font-size: 1rem;
+        padding: 0.7rem;
+    }
+} 
+
+/* 푸터(footer) 스타일 */
+.footer {
+    background: #222; /* 어두운 배경색 */
+    color: #fff; /* 글씨는 흰색 */
+    padding: 2.2rem 0 1.2rem 0;
+    font-size: 1rem;
+    margin-top: 0;
+}
+.footer-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.footer-top {
+    margin-bottom: 1.2rem;
+    font-size: 1.05rem;
+}
+.footer-link {
+    color: #ffe066;
+    text-decoration: underline;
+    margin: 0 0.3rem;
+    font-weight: bold;
+}
+.footer-link:hover {
+    color: #fff;
+}
+.footer-info {
+    text-align: center;
+    margin-bottom: 1.2rem;
+    line-height: 1.7;
+}
+.footer-strong {
+    color: #ffe066;
+    font-weight: bold;
+}
+.footer-sns {
+    margin: 1.2rem 0 1.2rem 0;
+    display: flex;
+    gap: 1.2rem;
+    justify-content: center;
+    align-items: center;
+}
+.sns-icon img {
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    background: #fff;
+    padding: 3px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+    transition: transform 0.2s;
+}
+.sns-icon img:hover {
+    transform: scale(1.12) rotate(-5deg);
+    background: #ffe066;
+}
+.footer-copy {
+    margin-top: 1.2rem;
+    font-size: 0.98rem;
+    color: #bbb;
+    letter-spacing: 1px;
+    text-align: center;
+}
+
+/* 반응형: 모바일에서 폰트와 간격 줄이기 */
+@media (max-width: 600px) {
+    .footer-container {
+        padding: 0 0.3rem;
+    }
+    .footer-info {
+        font-size: 0.95rem;
+    }
+    .footer-sns {
+        gap: 0.7rem;
+    }
+    .sns-icon img {
+        width: 26px;
+        height: 26px;
+    }
+    .footer-copy {
+        font-size: 0.85rem;
+    }
+} 
