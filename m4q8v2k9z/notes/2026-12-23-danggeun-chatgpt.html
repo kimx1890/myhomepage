@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ko"><head>
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<title>당근에 안 쓰는 물건 올리기, 가격부터 판매 글까지 챗GPT에게 맡긴 순서와 쓴 문장 | LIFE NOTES</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800;900&display=swap">
+<style>
+:root{--blue:#d7edf6;--lime:#b9d038;--orange:#ff4932;--ink:#101010;--cream:#faf9f3;color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:Arial,'Malgun Gothic','Apple SD Gothic Neo',sans-serif}
+a{color:inherit;text-decoration:none}
+header{position:sticky;top:0;z-index:5;background:rgba(250,249,243,.96);border-bottom:1px solid #222;display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap;padding:18px 3vw;font-size:13px;letter-spacing:.08em}
+header strong{font-size:16px}
+.brand-home:hover{text-decoration:underline}
+nav{display:flex;gap:22px;align-items:center;flex-wrap:wrap}
+nav a:hover{text-decoration:underline}
+.back-main{font-weight:800;color:var(--orange);letter-spacing:.04em}
+.nav-out{border:1px solid #111;border-radius:100px;padding:5px 11px;font-weight:800;white-space:nowrap}
+.nav-out:hover{background:#111;color:#fff;text-decoration:none}
+.top{background:var(--blue);padding:clamp(44px,6vw,84px) 3vw clamp(36px,4.6vw,62px)}
+.eyebrow{font-size:12px;font-weight:800;letter-spacing:.14em;margin-bottom:20px}
+.top h1{margin:0;max-width:1180px;font-size:clamp(31px,4.7vw,64px);line-height:1.17;letter-spacing:-.055em;font-weight:900;word-break:keep-all}
+.top .meta{margin:24px 0 0;font:700 clamp(14.5px,1.6vw,19px)/1.5 'Noto Sans KR','Malgun Gothic',sans-serif;letter-spacing:-.02em;color:#222}
+.top .meta .sep{margin:0 7px;color:#8a8a8a;font-weight:500}
+main{padding:clamp(36px,5vw,64px) 3vw 100px}
+.wrap{max-width:1040px;margin:0 auto}
+.kicker{font-size:12px;font-weight:800;letter-spacing:.14em;margin:0 0 14px;color:#555}
+.lead{margin:0;font:700 clamp(19px,2.2vw,26px)/1.62 'Noto Sans KR','Malgun Gothic',sans-serif;letter-spacing:-.03em;word-break:keep-all}
+.facts{display:grid;grid-template-columns:minmax(230px,1.5fr) repeat(4,minmax(0,1fr));margin:clamp(26px,3.2vw,38px) 0 0;border-top:2px solid #111;border-bottom:1px solid #111}
+.facts>div{padding:13px 16px 13px 0;min-width:0}
+.facts dt{font:800 11px/1.2 Arial,'Malgun Gothic',sans-serif;letter-spacing:.1em;color:#666;margin-bottom:6px}
+.facts dd{margin:0;font:700 15px/1.4 'Noto Sans KR','Malgun Gothic',sans-serif;letter-spacing:-.02em;word-break:keep-all}
+.facts a{border-bottom:1px solid #111}
+.facts a:hover{color:var(--orange);border-color:var(--orange)}
+.status{display:flex;gap:14px;align-items:flex-start;border:2px solid var(--orange);background:#fff;padding:clamp(16px,2.2vw,24px);margin:clamp(26px,3.4vw,40px) 0 0}
+.status-tag{flex:0 0 auto;background:var(--orange);color:#fff;font:800 12px/1 Arial,'Malgun Gothic',sans-serif;letter-spacing:.06em;padding:8px 12px}
+.status p{margin:0;font:800 clamp(15.5px,1.8vw,20px)/1.55 'Noto Sans KR','Malgun Gothic',sans-serif;letter-spacing:-.03em;word-break:keep-all}
+.status .sub{margin-top:8px;font:500 13.5px/1.6 'Noto Sans KR','Malgun Gothic',sans-serif;letter-spacing:-.01em;color:#555}
+.plan{border:2px dashed #111;background:#fff;padding:clamp(18px,2.6vw,30px);margin:clamp(30px,4vw,46px) 0 0}
+.plan-label{display:inline-block;font:800 11.5px/1 Arial,'Malgun Gothic',sans-serif;letter-spacing:.1em;color:#fff;background:var(--orange);padding:7px 11px;margin:0 0 12px}
+.plan h3{font:900 clamp(19px,2.4vw,29px)/1.25 'Noto Sans KR','Malgun Gothic',sans-serif;letter-spacing:-.04em;margin:0 0 8px;word-break:keep-all}
+.plan p{margin:0;font:500 clamp(15px,1.6vw,18px)/1.7 'Noto Sans KR','Malgun Gothic',sans-serif;color:#222;word-break:keep-all}
+.plan .quote{margin-top:10px;padding-left:14px;border-left:4px solid var(--orange);font-weight:700;letter-spacing:-.02em;color:#111}
+.todo{background:#111;color:#fff;padding:clamp(22px,3.2vw,38px);margin-top:clamp(30px,4vw,46px)}
+.todo .eyebrow{color:var(--lime);margin:0 0 10px}
+.todo h3{font:900 clamp(21px,2.6vw,33px)/1.2 'Noto Sans KR','Malgun Gothic',sans-serif;letter-spacing:-.045em;margin:0 0 16px;color:#fff;word-break:keep-all}
+.todo ol{list-style:none;margin:0;padding:0;counter-reset:todo;border-top:1px solid #666}
+.todo li{counter-increment:todo;display:grid;grid-template-columns:32px minmax(0,1fr);gap:10px;padding:13px 0;border-bottom:1px solid #3d3d3d;font:500 clamp(14.5px,1.5vw,16.5px)/1.65 'Noto Sans KR','Malgun Gothic',sans-serif;color:#f1f1e9;word-break:keep-all;min-width:0}
+.todo li:before{content:counter(todo,decimal-leading-zero);font:800 12.5px/1.6 Arial,sans-serif;color:var(--orange)}
+.todo li:last-child{border-bottom:0}
+.todo .sub{display:block;margin-top:3px;font-size:.88em;color:#b8b8b0}
+.todo .note{margin:14px 0 0;font:500 13px/1.6 'Noto Sans KR','Malgun Gothic',sans-serif;color:#9c9c94;word-break:keep-all}
+.block{margin:clamp(30px,4vw,46px) 0 0}
+.body{margin:0;font:500 clamp(15px,1.6vw,18px)/1.75 'Noto Sans KR','Malgun Gothic',sans-serif;color:#222;word-break:keep-all}
+.body+.body{margin-top:8px}
+.small{font-size:clamp(13.5px,1.4vw,15.5px);color:#555}
+.figs{list-style:none;margin:12px 0 0;padding:0;border-top:1px solid #111}
+.figs li{padding:12px 0;border-bottom:1px solid #d5d5d5;font:500 15px/1.6 'Noto Sans KR','Malgun Gothic',sans-serif;word-break:keep-all}
+.figs b{display:block;font-weight:800;letter-spacing:-.02em}
+.figs span{display:block;color:#555;font-size:14px}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin:clamp(34px,4.4vw,52px) 0 0}
+.btn-orange,.btn-line{display:inline-flex;align-items:center;border-radius:100px;padding:14px 24px;font:800 15px/1 'Noto Sans KR','Malgun Gothic',sans-serif;letter-spacing:.01em}
+.btn-orange{background:var(--orange);color:#fff;border:2px solid var(--orange)}
+.btn-orange:hover{background:#111;border-color:#111}
+.btn-line{border:2px solid #111;color:#111;background:transparent}
+.btn-line:hover{background:#111;color:#fff}
+.btn-orange:focus-visible,.btn-line:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.foot{margin-top:clamp(36px,4.6vw,54px);font-size:12px;font-weight:800;letter-spacing:.08em;color:#666}
+@media(max-width:700px){
+ nav{gap:12px;font-size:11px}
+ .top,main{padding-left:6vw;padding-right:6vw}
+ .status{flex-direction:column;gap:10px}
+ .facts{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 16px}
+}
+</style>
+</head><body>
+<header><strong><a class="brand-home" href="../index.html">LIFE / NOTES</a></strong><nav><a class="back-main" href="../index.html">← 목록으로</a><a class="nav-out" href="https://lounge.aimax.ai.kr/worldclass/danggeun-chatgpt-sell-prompts" target="_blank" rel="noopener">원문 보기 ↗</a></nav></header>
+<div class="top">
+  <div class="eyebrow">LIFE NOTES / NO. <span id="no">01</span> · AI 활용 · 중고거래</div>
+  <h1>당근에 안 쓰는 물건 올리기, 가격부터 판매 글까지 챗GPT에게 맡긴 순서와 쓴 문장</h1>
+  <p class="meta">메이크패밀리 라운지 · AI 사장학교<span class="sep">/</span>원문 발행 2026. 12. 21.<span class="sep">/</span>등록 2026. 12. 23.</p>
+</div>
+<main><article class="wrap">
+
+<p class="kicker">SUMMARY / 요약</p>
+<p class="lead">집에 안 쓰는 물건 사진을 AI에게 주고, 얼마에 팔지부터 판매 글까지 맡겨 본 과정입니다. 마지막에는 사진 1장으로 당근 글쓰기 화면까지 채우게 만들었습니다.</p>
+
+<dl class="facts">
+  <div><dt>원문</dt><dd><a href="https://lounge.aimax.ai.kr/worldclass/danggeun-chatgpt-sell-prompts" target="_blank" rel="noopener">메이크패밀리 라운지 (AI 사장학교) ↗</a></dd></div>
+  <div><dt>원문 발행</dt><dd>2026. 12. 21.</dd></div>
+  <div><dt>등록</dt><dd>2026. 12. 23.</dd></div>
+  <div><dt>갈래</dt><dd>AI 활용 · 중고거래</dd></div>
+  <div><dt>원문 읽기</dt><dd>5분</dd></div>
+</dl>
+
+<div class="status" role="status">
+  <span class="status-tag">대기 중</span>
+  <div>
+    <p>본문 전체와 실제 프롬프트는 메이크패밀리 라운지(Google) 로그인 완료 후 이 페이지에 그대로 채워 업데이트할 예정입니다.</p>
+    <p class="sub">지금은 로그인 없이 공개된 도입부와 목차만 정리해 두었습니다.</p>
+  </div>
+</div>
+
+<div class="plan">
+  <span class="plan-label">핵심 팁 · 원문 요약</span>
+  <h3>AI가 처음 말한 가격은 그대로 쓰지 않습니다</h3>
+  <p class="quote">“AI가 처음 말한 가격은 그대로 쓰지 말고, 실제로 팔린 가격을 찾아서 고치라고 한 번 더 시키세요.”</p>
+</div>
+
+<div class="todo">
+  <p class="eyebrow">IN THIS ARTICLE / 이 글에서 볼 내용</p>
+  <h3>원문 목차 7개</h3>
+  <ol>
+    <li><span>사진부터 주고, 올릴 물건은 AI가 고르게 했어요<span class="sub">물건 5개를 찍어 주니 이름, 가격, 합계를 표로 정리해 줬어요. (로그인 없이 공개된 첫 문단)</span></span></li>
+    <li><span>실제로 팔린 가격을 찾아서 고치게 했어요</span></li>
+    <li><span>사진은 직접 찍고, 어떻게 찍을지만 물어보세요</span></li>
+    <li><span>당근에도 AI 글쓰기가 있어서 비교해 봤어요</span></li>
+    <li><span>안 팔릴 때 가격을 얼마나 내릴지도 물어봤어요</span></li>
+    <li><span>당근 글쓰기 화면까지 채우게 만들었어요</span></li>
+    <li><span>오늘은 물건 1개만 찍어서 물어보세요</span></li>
+  </ol>
+  <p class="note">1번의 설명 문단만 로그인 없이 공개되어 있어 원문 그대로 옮겼고, 2~7번은 공개된 목차 제목만 옮겼습니다.</p>
+</div>
+
+<section class="block">
+  <p class="kicker">NOTE / 참고</p>
+  <p class="body">촬영하면서 오픈AI의 작업용 앱 ‘코덱스’에 쓴 문장을 옮겨 다듬은 글입니다. 올린 글은 촬영용이라 올리고 나서 바로 ‘예약중’으로 바꿨기 때문에, 이 방법으로 얼마나 빨리 팔리는지는 아직 확인되지 않았습니다.</p>
+  <p class="body small" style="margin-top:18px">원문 첫 화면에 실린 그림 설명</p>
+  <ul class="figs">
+    <li><b>집에 있던 물건 5개와 두 AI가 말한 가격</b><span>집에서 찍은 물건 5개와 당근 AI, 챗GPT 가격 비교</span></li>
+    <li><b>같은 펜슬인데 두 AI가 말한 가격이 달랐어요</b><span>같은 펜슬을 당근 AI는 14,000~18,000원, 챗GPT는 25,000원으로 본 비교</span></li>
+  </ul>
+</section>
+
+<div class="actions">
+  <a class="btn-orange" href="https://lounge.aimax.ai.kr/worldclass/danggeun-chatgpt-sell-prompts" target="_blank" rel="noopener">원문 보기 ↗</a>
+  <a class="btn-line" href="../index.html">← 목록으로</a>
+</div>
+
+<p class="foot">LIFE NOTES · 생활 자료 모음 — 원문의 글과 그림은 원저자에게 있습니다.</p>
+</article></main>
+<script src="../notes.js?v=1"></script>
+<script>
+(function(){
+  var notes=window.__LIFE_NOTES||[];
+  var here='notes/'+location.pathname.split('/').pop();
+  for(var i=0;i<notes.length;i++){
+    if(notes[i].page===here){
+      var el=document.getElementById('no');
+      if(el) el.textContent=(i+1<10?'0':'')+(i+1);
+      break;
+    }
+  }
+})();
+</script>
+</body></html>
