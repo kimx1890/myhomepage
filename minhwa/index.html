@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>민화의 생활 정리장</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2712%27%20fill%3D%27%23b40f6e%27%2F%3E%3Cellipse%20cx%3D%2732%27%20cy%3D%2732%27%20rx%3D%2721%27%20ry%3D%2725%27%20fill%3D%27%23fbf2e1%27%20stroke%3D%27%23a67c2a%27%20stroke-width%3D%273%27%2F%3E%3Ctext%20x%3D%2732%27%20y%3D%2745%27%20font-family%3D%27Georgia%2Cserif%27%20font-style%3D%27italic%27%20font-size%3D%2736%27%20text-anchor%3D%27middle%27%20fill%3D%27%23b40f6e%27%3EM%3C%2Ftext%3E%3C%2Fsvg%3E">
+<meta name="description" content="맨 위 메모장에 자유롭게 적고, 할 일을 단기·중기·장기로 나누어 적고 24절기와 공휴일이 표시된 달력에서 날짜별로 보며, 개인 자료를 세 개의 서랍에 나누어 보관하는 페이지. 중요한 서류 사본, 책 자료, 관상학 자료를 제목·분류·메모와 함께 적고 사진이나 PDF를 붙여 두었다가 검색해서 꺼내 본다. 무늬 없는 깊은 마젠타 바탕 위에 아이보리 종이와 금박 액자를 겹친 익스퀴짓 빈티지 스타일. 개인 아카이브, 자료 정리함, 문서 보관함.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Gothic+A1:wght@400;600;800&family=Nanum+Myeongjo:wght@700;800&family=Pinyon+Script&family=Playfair+Display:ital,wght@1,700;1,900&display=swap" rel="stylesheet">
+<style>
+/* 레이아웃: 한 줄 세로 흐름. 무늬 없는 깊은 마젠타 바탕 위에 아이보리 종이와 금박 액자를 겹치고, '새로 보관하기'만 연분홍 종이에 마젠타 테. 단일 테마(의도). */
+:root{--wall:#b40f6e;--wall2:#8f0757;--paper:#fbf2e1;--paper2:#f2e3c8;--ink:#34102b;--mute:#7c5870;--gold:#a67c2a;--goldl:#e6c987;--emerald:#0c7d70;--point:#ff2fc4;--field:#fffaf0;--btn:#34102b;--btnink:#fbf2e1;
+--display:"GyeonggiTitle","Nanum Myeongjo","Noto Serif KR",serif;--deco:"Playfair Display","Nanum Myeongjo",serif;--script:"Pinyon Script","Playfair Display",cursive;--body:"GyeonggiBatang","Gothic A1","Apple SD Gothic Neo","Malgun Gothic",Dotum,sans-serif;color-scheme:light}
+@font-face{font-family:"GyeonggiTitle";src:url("fonts/GyeonggiTitleM.woff") format("woff");font-weight:100 900;font-display:swap}
+@font-face{font-family:"GyeonggiBatang";src:url("fonts/GyeonggiBatang.woff") format("woff");font-weight:100 900;font-display:swap}
+*{box-sizing:border-box}
+html{background:var(--wall)}
+body{margin:0;color:var(--paper);font:400 16px/1.6 var(--body);-webkit-text-size-adjust:100%;background:var(--wall)}
+main{max-width:720px;margin:0 auto;padding:0 16px 56px;display:flex;flex-direction:column;gap:26px}
+h1,h2,h3{font-family:var(--display);font-weight:800;margin:0;text-wrap:balance}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+[hidden]{display:none!important}
+:focus-visible{outline:2px solid var(--point);outline-offset:2px}
+.frame{position:relative;color:var(--ink);background:var(--paper);border:1px solid var(--gold);border-radius:3px;box-shadow:inset 0 0 0 5px var(--paper),inset 0 0 0 6px var(--gold),inset 0 0 0 9px var(--paper),inset 0 0 0 10px rgba(166,124,42,.45),0 10px 26px rgba(60,0,35,.45);padding:28px 20px 24px}
+.frame::before{content:"\2766";position:absolute;top:-15px;left:50%;transform:translateX(-50%);width:44px;text-align:center;font-size:20px;line-height:28px;color:var(--gold);background:var(--paper);border:1px solid var(--gold);border-radius:50%}
+.head{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.head h2{font-size:22px;letter-spacing:.02em;color:var(--wall2)}
+.head::after{content:"";flex:1;height:5px;border-top:1px solid var(--gold);border-bottom:1px solid var(--gold)}
+.head .count{order:3;font-family:var(--deco);font-style:italic;font-weight:700;font-size:18px;color:var(--gold)}
+.field{width:100%;min-height:46px;background:var(--field);border:1px solid var(--gold);padding:10px 12px;border-radius:2px;color:var(--ink)}
+.field::placeholder{color:var(--mute);opacity:.85}
+.btn{min-height:46px;padding:0 20px;background:var(--btn);color:var(--btnink);border:1px solid var(--gold);border-radius:2px;font-weight:800;letter-spacing:.04em}
+.btn:hover{filter:brightness(1.15)}
+.btn:disabled{opacity:.6;cursor:default}
+.empty{color:var(--mute);font-size:15px;padding:6px 0;margin:0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+
+<style>
+.hero{text-align:center;padding:30px 0 0}
+.cameo{width:150px;height:190px;margin:0 auto;border-radius:50%;display:grid;place-items:center;background:radial-gradient(ellipse at 50% 35%,#fffaf0,var(--paper2));border:2px solid var(--goldl);box-shadow:0 0 0 5px var(--wall2),0 0 0 7px var(--goldl),0 0 0 12px var(--wall2),0 0 0 13px var(--goldl),0 14px 30px rgba(50,0,30,.5)}
+.cameo span{font-family:var(--script);font-size:120px;line-height:1;color:var(--wall);padding-top:14px}
+.eyebrow{font-family:var(--script);color:var(--goldl);font-size:34px;line-height:1.1;margin:30px 0 0}
+.hero h1{font-size:clamp(36px,10vw,56px);line-height:1.2;letter-spacing:.06em;color:#fff7ea;text-shadow:0 2px 0 var(--wall2),0 6px 18px rgba(50,0,30,.55)}
+.sub{margin:10px 0 0;color:#ffe3f3;font-size:16px}
+</style>
+<header class="hero">
+  <div class="cameo" aria-hidden="true"><span>M</span></div>
+  <p class="eyebrow">Minhwa&rsquo;s</p>
+  <h1>생활 정리장</h1>
+  <p class="sub">메모장, 할 일과 달력, 그리고 세 개의 자료 서랍</p>
+</header>
+
+
+<style>
+.pad{display:block;width:100%;min-height:232px;resize:vertical;border:0;border-radius:0;padding:4px 6px 0;color:var(--ink);font-size:17px;line-height:32px;background:repeating-linear-gradient(transparent 0 31px,rgba(166,124,42,.45) 31px 32px) local,var(--paper)}
+.pad::placeholder{color:var(--mute);opacity:.85}
+.padstate{margin:8px 0 0;text-align:right;color:var(--mute);font-size:15px;min-height:24px}
+</style>
+<section class="frame" aria-labelledby="hMemo">
+  <div class="head"><h2 id="hMemo">메모장</h2></div>
+  <textarea class="pad" id="memoPad" aria-label="메모장" placeholder="떠오르는 대로 적어 두세요. 적는 대로 저장됩니다."></textarea>
+  <p class="padstate" id="memoState" role="status"></p>
+</section>
+
+<style>
+.chips{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:10px}
+.chip{min-height:46px;padding:0 8px;background:var(--field);border:1px solid var(--gold);border-radius:23px;color:var(--ink);font-family:var(--display);font-weight:800}
+.chip b{font-family:var(--deco);font-style:italic;color:var(--gold);margin-left:6px}
+.chip[aria-pressed=true]{background:var(--wall);border-color:var(--wall);color:#fff7ea}
+.chip[aria-pressed=true] b{color:#ffd6ee}
+ul{list-style:none;margin:0;padding:0}
+.row{display:flex;align-items:center;gap:6px;padding:6px 0;border-bottom:1px dashed rgba(166,124,42,.5)}
+.row:last-child{border-bottom:0}
+.row .txt{flex:1;min-width:0;overflow-wrap:anywhere}
+.row.done .txt{color:var(--mute);text-decoration:line-through}
+.chk{flex:none;width:42px;height:42px;display:grid;place-items:center;background:none;border:0;padding:0}
+.chk i{width:22px;height:22px;border:1.5px solid var(--gold);background:var(--field);display:grid;place-items:center;transform:rotate(45deg)}
+.chk[aria-pressed=true] i{background:var(--emerald);border-color:var(--emerald)}
+.chk[aria-pressed=true] i::after{content:"";width:6px;height:11px;border:solid #fff;border-width:0 2.5px 2.5px 0;transform:translate(-1px,-1px)}
+.tag{flex:none;font-size:15px;color:var(--emerald);border:1px solid var(--emerald);border-radius:2px;padding:1px 8px;white-space:nowrap}
+.tag.late{color:var(--wall);border-color:var(--wall);font-weight:800}
+.add{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.add .field{flex:1 1 150px;width:auto;min-width:0}
+.add input[type=date]{flex:0 1 170px}
+</style>
+<section class="frame" aria-labelledby="hTodo">
+  <div class="head"><h2 id="hTodo">할 일</h2><span class="count" id="todoCount"></span></div>
+  <div class="chips" id="terms" role="group" aria-label="기간 고르기"></div>
+  <p class="hint" id="termHint" style="margin-top:0"></p>
+  <ul id="todoList"></ul>
+  <form class="add" id="todoForm">
+    <input class="field" id="todoText" aria-label="할 일" placeholder="할 일 적기" autocomplete="off">
+    <input class="field" id="todoDate" aria-label="날짜 (없어도 됩니다)" type="date">
+    <button class="btn" type="submit">추가</button>
+  </form>
+</section>
+
+<style>
+.calnav{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px}
+.calnav strong{font-family:var(--display);font-size:20px;color:var(--wall2)}
+.calnav button{width:46px;height:46px;background:var(--field);border:1px solid var(--gold);border-radius:50%;font-size:20px;color:var(--ink)}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}
+.cal .dow{text-align:center;font-size:15px;color:var(--mute);padding:2px 0}
+.cal .dow:first-child,.cal .d.sun b{color:var(--wall)}
+.cal .d{position:relative;min-height:48px;background:var(--field);border:1px solid rgba(166,124,42,.5);border-radius:2px;padding:0;display:grid;place-items:center}
+.cal .d b{font-family:var(--deco);font-style:italic;font-weight:700;font-size:17px;color:var(--ink)}
+.cal .d.has::after{content:"";position:absolute;bottom:5px;left:50%;width:7px;height:7px;margin-left:-3.5px;border-radius:50%;background:var(--point)}
+.cal .d.now{border:2px solid var(--emerald)}
+.cal .d[aria-pressed=true]{background:var(--wall);border-color:var(--wall)}
+.cal .d[aria-pressed=true] b{color:#fff7ea}
+.cal .d[aria-pressed=true].has::after{background:#fff7ea}
+.cal .d.hol{background:#ffe1f0}
+.cal .d.term::before{content:"";position:absolute;top:5px;right:5px;width:8px;height:8px;background:var(--emerald);transform:rotate(45deg)}
+.cal .d[aria-pressed=true].hol{background:var(--wall)}
+.marks{display:flex;flex-wrap:wrap;gap:6px 8px;margin-top:12px}
+.marks li{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--gold);background:var(--field);padding:3px 10px;font-size:15px}
+.marks b{font-family:var(--deco);font-style:italic}
+.marks .h{color:var(--wall);font-weight:800}
+.marks .t{color:var(--emerald);font-weight:800}
+.dayhead{font-size:17px;color:var(--emerald);margin:16px 0 2px}
+</style>
+<section class="frame" aria-labelledby="hCal">
+  <div class="head"><h2 id="hCal">달력</h2></div>
+  <div class="calnav"><button type="button" id="calPrev" aria-label="이전 달">‹</button><strong id="calTitle"></strong><button type="button" id="calNext" aria-label="다음 달">›</button></div>
+  <div class="cal" id="cal"></div>
+  <ul class="marks" id="monthMarks" aria-label="이달의 공휴일과 절기"></ul>
+  <p class="hint" id="calNote" style="margin:6px 0 0" hidden>설날·부처님오신날·추석은 2026~2030년만 들어 있습니다.</p>
+  <h3 class="dayhead" id="dayHead"></h3>
+  <ul id="dayList"></ul>
+  <p class="hint" style="margin:8px 0 0">분홍 칸은 공휴일, 초록 마름모는 절기, 아래 점은 할 일입니다. 날짜를 누르면 그날의 할 일이 보이고, 위 할 일 칸의 날짜도 그날로 맞춰집니다.</p>
+</section>
+
+<style>
+.drawers{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.drawer{position:relative;min-height:112px;padding:14px 6px 12px;color:var(--ink);background:linear-gradient(var(--paper),var(--paper2));border:1px solid var(--gold);border-radius:60px 60px 3px 3px;box-shadow:inset 0 0 0 4px var(--paper),inset 0 0 0 5px var(--gold),0 8px 18px rgba(60,0,35,.4);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;line-height:1.3}
+.drawer .n{font-family:var(--deco);font-style:italic;font-weight:900;font-size:28px;color:var(--wall);font-variant-numeric:tabular-nums}
+.drawer .l{font-family:var(--display);font-weight:800;font-size:16px;word-break:keep-all;text-align:center}
+.drawer[aria-pressed=true]{background:#ffb3d9;border-color:var(--wall);box-shadow:inset 0 0 0 4px #ffb3d9,inset 0 0 0 6px var(--wall),0 10px 24px rgba(40,0,25,.45)}
+</style>
+<nav class="drawers" id="drawers" aria-label="서랍 고르기"></nav>
+
+<style>
+.focus{--paper:#ffb3d9;--field:#fff3f9;--btn:var(--wall);--btnink:#fff7ea;box-shadow:inset 0 0 0 5px var(--paper),inset 0 0 0 6px var(--gold),inset 0 0 0 9px var(--paper),inset 0 0 0 10px var(--wall),0 10px 26px rgba(60,0,35,.45)}
+.focus .head h2{color:var(--wall)}
+.form{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.form label{display:flex;flex-direction:column;gap:4px;font-size:15px;color:var(--mute);min-width:0}
+.form .wide{grid-column:1/-1}
+.form textarea{min-height:84px;resize:vertical}
+.form input[type=file]{padding:9px 10px}
+.form .act{grid-column:1/-1;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.msg{font-size:15px;color:var(--mute);margin:0}
+@media (max-width:440px){.form{grid-template-columns:1fr}}
+</style>
+<section class="frame focus" aria-labelledby="hAdd">
+  <div class="head"><h2 id="hAdd">새로 보관하기</h2></div>
+  <form class="form" id="addForm">
+    <label class="wide">제목<input class="field" id="fTitle" autocomplete="off" required></label>
+    <label>분류<input class="field" id="fCat" list="catList" autocomplete="off"></label>
+    <label>링크 (있으면)<input class="field" id="fLink" type="url" placeholder="https://" autocomplete="off"></label>
+    <label class="wide">메모<textarea class="field" id="fMemo"></textarea></label>
+    <label class="wide" id="fileWrap">사진·PDF 붙이기<input class="field" id="fFiles" type="file" multiple accept="image/*,application/pdf,text/plain,text/markdown,text/csv"></label>
+    <datalist id="catList"></datalist>
+    <div class="act"><button class="btn" type="submit" id="saveBtn">서랍에 넣기</button><p class="msg" id="formMsg" role="status"></p></div>
+  </form>
+</section>
+
+<style>
+.search{margin-bottom:6px}
+.hint{color:var(--mute);font-size:15px;margin:-6px 0 12px}
+.group h3{font-size:18px;color:var(--emerald);margin:18px 0 4px;display:flex;align-items:center;gap:10px}
+.group h3::after{content:"";flex:1;border-top:1px dashed var(--gold)}
+.item{padding:12px 0;border-bottom:1px dashed rgba(166,124,42,.5)}
+.group .item:last-child{border-bottom:0}
+.item .top{display:flex;align-items:flex-start;gap:8px}
+.item .ttl{flex:1;min-width:0;font-weight:800;font-size:17px;overflow-wrap:anywhere}
+.item .when{font-family:var(--deco);font-style:italic;color:var(--mute);font-size:15px;white-space:nowrap;padding-top:2px}
+.item .memo{white-space:pre-wrap;overflow-wrap:anywhere;margin:4px 0 0}
+.item a{color:var(--wall2);overflow-wrap:anywhere}
+.files{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.thumb{width:92px;height:92px;padding:0;border:1px solid var(--gold);background:var(--paper2);box-shadow:inset 0 0 0 3px var(--paper);overflow:hidden}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.filelink{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;border:1px solid var(--gold);background:var(--field);text-decoration:none;font-size:15px;max-width:100%}
+.del{flex:none;min-width:40px;min-height:36px;background:none;border:1px solid transparent;color:var(--mute);font-size:15px;padding:0 8px}
+.del.armed{border-color:var(--wall);color:var(--wall);font-weight:800}
+</style>
+<section class="frame" aria-labelledby="hList">
+  <div class="head"><h2 id="hList"></h2><span class="count" id="listCount"></span></div>
+  <p class="hint" id="drawerHint"></p>
+  <input class="field search" id="q" type="search" aria-label="이 서랍에서 찾기" placeholder="이 서랍에서 찾기" autocomplete="off">
+  <div id="list"></div>
+</section>
+
+<style>
+.status{text-align:center;color:#ffe3f3;font-size:15px;margin:0}
+.viewer{position:fixed;inset:0;background:rgba(30,0,20,.92);display:grid;place-items:center;padding:16px;z-index:10}
+.viewer img{max-width:100%;max-height:calc(100% - 70px);border:1px solid var(--goldl);background:#fff}
+.viewer .bar{position:absolute;left:0;right:0;bottom:14px;display:flex;justify-content:center;gap:10px}
+.viewer a{display:inline-flex;align-items:center;min-height:46px;padding:0 18px;color:var(--paper);border:1px solid var(--goldl);text-decoration:none}
+</style>
+<p class="status" id="status" role="status">이 브라우저에만 저장됩니다.</p>
+<p class="status">이 화면에 적은 내용과 붙여 둔 파일은 이 브라우저에만 저장됩니다. 브라우저 기록을 지우면 함께 지워집니다.</p>
+</main>
+<div class="viewer" id="viewer" hidden>
+  <img id="viewerImg" alt="">
+  <div class="bar"><a id="viewerOpen" target="_blank" rel="noopener">원본 열기</a><button class="btn" type="button" id="viewerClose">닫기</button></div>
+</div>
+
+<script>
+/* 로컬 저장소: 목록·메모·할 일은 localStorage('minhwa-archive-v1'), 붙인 사진·PDF는 IndexedDB('minhwa-files').
+   이 페이지에는 서버가 없으므로 적은 내용은 이 브라우저에만 남습니다. */
+(function(){
+  const DB_NAME='minhwa-files', STORE='files';
+  let idbPromise=null;
+  const mem=new Map();        // IndexedDB를 못 쓰는 환경을 위한 대체 저장소(이번 방문 동안만)
+  const urls=new Map();       // 파일 id -> object URL
+  const loading=new Map();
+  function openDB(){
+    if(idbPromise)return idbPromise;
+    idbPromise=new Promise((res,rej)=>{
+      try{
+        const r=indexedDB.open(DB_NAME,1);
+        r.onupgradeneeded=()=>{const d=r.result;if(!d.objectStoreNames.contains(STORE))d.createObjectStore(STORE)};
+        r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error);
+      }catch(e){rej(e)}
+    });
+    return idbPromise;
+  }
+  function tx(mode,fn){
+    return openDB().then(d=>new Promise((res,rej)=>{
+      const t=d.transaction(STORE,mode),s=t.objectStore(STORE);let q;try{q=fn(s)}catch(e){rej(e);return}
+      t.oncomplete=()=>res(q?q.result:undefined);t.onerror=()=>rej(t.error);t.onabort=()=>rej(t.error);
+    }));
+  }
+  const fileStore={
+    async put(id,rec){try{await tx('readwrite',s=>s.put(rec,id))}catch(e){mem.set(id,rec)}},
+    async get(id){if(mem.has(id))return mem.get(id);try{return await tx('readonly',s=>s.get(id))}catch(e){return null}},
+    async del(id){if(mem.has(id))mem.delete(id);try{await tx('readwrite',s=>s.delete(id))}catch(e){}}
+  };
+  const assets={
+    async upload(file){
+      const id=(crypto.randomUUID?crypto.randomUUID():('f'+Date.now()+Math.random().toString(16).slice(2)));
+      await fileStore.put(id,{blob:file,name:file.name||'',type:file.type||'',size:file.size||0});
+      return {id,contentType:file.type||'',sizeBytes:file.size||0};
+    },
+    delete(id){urls.delete(id);return fileStore.del(id)}
+  };
+  window.claude={use:async function(name){return name==='assets'?assets:null}};
+  window.blobUrl=function(id){
+    if(urls.has(id))return urls.get(id);
+    if(!loading.has(id)){
+      loading.set(id,true);
+      fileStore.get(id).then(rec=>{loading.delete(id);if(!rec||!rec.blob)return;urls.set(id,URL.createObjectURL(rec.blob));render()});
+    }
+    return '';
+  };
+})();
+</script>
+<script>
+const $=id=>document.getElementById(id);
+const el=(tag,cls,txt)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e};
+const uid=()=>(crypto.randomUUID?crypto.randomUUID():String(Date.now())+Math.random().toString(16).slice(2));
+const CABS=[
+ {id:'docs',name:'중요 서류 사본',hint:'계약서, 증명서, 보증서처럼 다시 찾게 되는 서류의 사본을 넣어 둡니다.',cat:'예: 집, 학교, 보험'},
+ {id:'books',name:'책 자료',hint:'책에 쓸 메모, 참고 자료, 원고 조각을 모아 둡니다.',cat:'예: 책 제목, 참고 문헌'},
+ {id:'face',name:'관상학 자료',hint:'관상학 공부 노트, 도판, 참고 문헌을 정리해 둡니다.',cat:'예: 이목구비, 고전, 수업 노트'}];
+const LS='minhwa-archive-v1';
+const TERMS=[{id:'short',name:'단기',hint:'이번 주 안에 끝낼 일'},{id:'mid',name:'중기',hint:'몇 달 안에 해낼 일'},{id:'long',name:'장기',hint:'몇 해를 두고 이룰 일'}];
+const DOW=['일','월','화','수','목','금','토'];
+const ymd=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const NOW=new Date();
+const S={items:new Map(),cab:'docs',q:'',term:'short',y:NOW.getFullYear(),m:NOW.getMonth(),day:ymd(NOW)};
+const pending=new Set();
+let db=null,assets=null;
+
+function loadLocal(){try{JSON.parse(localStorage.getItem(LS)||'[]').forEach(i=>{if(i&&i.id)S.items.set(i.id,i)})}catch(e){}}
+function saveLocal(){try{localStorage.setItem(LS,JSON.stringify([...S.items.values()]))}catch(e){setStatus('저장하지 못했습니다. 브라우저 저장 공간을 확인해 주세요.')}}
+function setStatus(t){$('status').textContent=t}
+function fail(){setStatus('저장하지 못했습니다. 연결을 확인하고 다시 시도해 주세요.')}
+function push(item){pending.add(item.id);return db.doc('archive/'+item.id).set(item).then(()=>{pending.delete(item.id);setStatus('저장됨 · 어느 기기에서 열어도 이어집니다')}).catch(fail)}
+function put(item){S.items.set(item.id,item);saveLocal();render();if(db)push(item);else pending.add(item.id)}
+function del(item){S.items.delete(item.id);pending.delete(item.id);saveLocal();render();
+  if(db)db.doc('archive/'+item.id).delete().catch(fail);
+  if(assets)(item.files||[]).forEach(f=>{try{assets.delete(f.id).catch(()=>{})}catch(e){}})}
+const inCab=c=>[...S.items.values()].filter(i=>i.cab===c);
+const size=n=>n>=1048576?(n/1048576).toFixed(1)+' MB':Math.max(1,Math.round((n||0)/1024))+' KB';
+const safeUrl=u=>/^https:\/\//i.test(u||'')?u:null;
+
+function renderDrawers(){
+  const nav=$('drawers');nav.replaceChildren();
+  CABS.forEach(c=>{const b=el('button','drawer');b.type='button';b.setAttribute('aria-pressed',String(S.cab===c.id));
+    b.append(el('span','n',String(inCab(c.id).length)),el('span','l',c.name));
+    b.onclick=()=>{S.cab=c.id;S.q='';$('q').value='';try{history.replaceState(null,'','#'+c.id)}catch(e){location.hash=c.id}render()};nav.append(b)});
+}
+function itemNode(it){
+  const box=el('div','item'),top=el('div','top'),d=new Date(it.ts||Date.now());
+  const x=el('button','del','×');x.type='button';x.setAttribute('aria-label','삭제: '+it.title);
+  x.onclick=()=>{if(x.classList.contains('armed')){del(it);return}x.classList.add('armed');x.textContent='삭제할까요?';setTimeout(()=>{x.classList.remove('armed');x.textContent='×'},4000)};
+  top.append(el('span','ttl',it.title),el('span','when',d.getFullYear()+'. '+(d.getMonth()+1)+'. '+d.getDate()+'.'),x);
+  box.append(top);
+  if(it.memo)box.append(el('p','memo',it.memo));
+  const u=safeUrl(it.link);
+  if(u){const a=el('a',null,u);a.href=u;a.target='_blank';a.rel='noopener';box.append(a)}
+  if(it.files&&it.files.length){const fs=el('div','files');
+    it.files.forEach(f=>{const src=blobUrl(f.id);
+      if(/^image\//.test(f.type||'')){const b=el('button','thumb');b.type='button';b.setAttribute('aria-label','크게 보기: '+(f.name||'사진'));
+        const im=el('img');im.loading='lazy';im.alt=f.name||'';if(src)im.src=src;b.append(im);b.onclick=()=>{const u=blobUrl(f.id);if(u)openViewer(u,f.name)};fs.append(b)}
+      else{const a=el('a','filelink',(f.name||'파일')+' · '+size(f.size));if(src){a.href=src;a.target='_blank';a.rel='noopener'}fs.append(a)}});
+    box.append(fs)}
+  return box;
+}
+function renderList(){
+  const cab=CABS.find(c=>c.id===S.cab);
+  $('hList').textContent=cab.name;$('drawerHint').textContent=cab.hint;$('fCat').placeholder=cab.cat;
+  const all=inCab(S.cab),q=S.q.trim().toLowerCase();
+  const list=all.filter(i=>!q||[i.title,i.cat,i.memo,i.link].concat((i.files||[]).map(f=>f.name)).some(t=>(t||'').toLowerCase().includes(q)));
+  $('listCount').textContent=q?list.length+' / '+all.length:String(all.length||'');
+  const cats=[...new Set(all.map(i=>i.cat||'').filter(Boolean))].sort((a,b)=>a.localeCompare(b,'ko'));
+  const dl=$('catList');dl.replaceChildren();cats.forEach(c=>{const o=el('option');o.value=c;dl.append(o)});
+  const out=$('list');out.replaceChildren();
+  if(!list.length){out.append(el('p','empty',q?'찾는 말이 들어간 자료가 없습니다.':'이 서랍은 아직 비어 있습니다. 위에서 첫 자료를 넣어 보세요.'));return}
+  const groups=new Map();
+  list.sort((a,b)=>(b.ts||0)-(a.ts||0)).forEach(i=>{const k=i.cat||'분류 없음';if(!groups.has(k))groups.set(k,[]);groups.get(k).push(i)});
+  [...groups.keys()].sort((a,b)=>a==='분류 없음'?1:b==='분류 없음'?-1:a.localeCompare(b,'ko')).forEach(k=>{
+    const g=el('div','group');g.append(el('h3',null,k));groups.get(k).forEach(i=>g.append(itemNode(i)));out.append(g)});
+}
+function todoRow(t,showTerm){
+  const li=el('li','row'+(t.done?' done':''));
+  const c=el('button','chk');c.type='button';c.setAttribute('aria-pressed',String(!!t.done));c.setAttribute('aria-label',(t.done?'끝냄 취소: ':'끝냄: ')+t.title);c.appendChild(el('i'));
+  c.onclick=()=>put({...t,done:!t.done});
+  li.append(c,el('span','txt',t.title));
+  if(showTerm)li.append(el('span','tag',(TERMS.find(x=>x.id===t.term)||TERMS[0]).name));
+  else if(t.due){const p=t.due.split('-').map(Number);li.append(el('span','tag'+(!t.done&&t.due<ymd(new Date())?' late':''),p[1]+'. '+p[2]+'.'))}
+  const x=el('button','del','×');x.type='button';x.setAttribute('aria-label','삭제: '+t.title);
+  x.onclick=()=>{if(x.classList.contains('armed')){del(t);return}x.classList.add('armed');x.textContent='삭제할까요?';setTimeout(()=>{x.classList.remove('armed');x.textContent='×'},4000)};
+  li.append(x);return li;
+}
+const todoSort=(a,b)=>((a.done?1:0)-(b.done?1:0))||(a.due||'9').localeCompare(b.due||'9')||((a.ts||0)-(b.ts||0));
+function renderTodo(){
+  const all=inCab('todo'),box=$('terms');box.replaceChildren();
+  TERMS.forEach(t=>{const b=el('button','chip',t.name);b.type='button';b.setAttribute('aria-pressed',String(S.term===t.id));
+    b.append(el('b',null,String(all.filter(i=>i.term===t.id&&!i.done).length)));b.onclick=()=>{S.term=t.id;renderTodo()};box.append(b)});
+  $('termHint').textContent=TERMS.find(t=>t.id===S.term).hint;
+  const list=all.filter(i=>i.term===S.term).sort(todoSort);
+  $('todoCount').textContent=list.length?list.filter(i=>!i.done).length+' / '+list.length:'';
+  const ul=$('todoList');ul.replaceChildren();
+  if(!list.length)ul.append(el('li','empty','아직 적은 일이 없습니다.'));else list.forEach(t=>ul.append(todoRow(t,false)));
+}
+const TERM_NAMES=['춘분','청명','곡우','입하','소만','망종','하지','소서','대서','입추','처서','백로','추분','한로','상강','입동','소설','대설','동지','소한','대한','입춘','우수','경칩'];
+function sunLon(ms){const T=((ms+69000)/86400000+2440587.5-2451545)/36525,r=Math.PI/180;
+  const L0=280.46646+36000.76983*T+0.0003032*T*T,M=(357.52911+35999.05029*T-0.0001537*T*T)*r;
+  const C=(1.914602-0.004817*T-0.000014*T*T)*Math.sin(M)+(0.019993-0.000101*T)*Math.sin(2*M)+0.000289*Math.sin(3*M);
+  const l=L0+C-0.00569-0.00478*Math.sin((125.04-1934.136*T)*r);return((l%360)+360)%360}
+function solarTerm(y,m,d){const t=Date.UTC(y,m,d)-9*3600000,a=Math.floor(sunLon(t)/15),b=Math.floor(sunLon(t+86400000)/15);return a===b?'':TERM_NAMES[b]}
+const LUNAR={2026:['02-17','05-24','09-25'],2027:['02-07','05-13','09-15'],2028:['01-27','05-02','10-03'],2029:['02-13','05-20','09-22'],2030:['02-03','05-09','09-12']};
+const holCache={};
+function holidays(y){
+  if(holCache[y])return holCache[y];
+  const H=new Map(),key=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+  const list=[];const add=(dt,name,mode)=>list.push({dt,name,mode});
+  const fx=(m,d,name,mode)=>add(new Date(y,m-1,d),name,mode);
+  fx(1,1,'신정','');fx(3,1,'삼일절','ss');if(y>=2026)fx(5,1,'노동절','ss');fx(5,5,'어린이날','ss');fx(6,6,'현충일','');
+  if(y>=2026)fx(7,17,'제헌절','ss');fx(8,15,'광복절','ss');fx(10,3,'개천절','ss');fx(10,9,'한글날','ss');fx(12,25,'성탄절','ss');
+  const L=LUNAR[y];
+  if(L){const mk=s=>{const p=s.split('-').map(Number);return new Date(y,p[0]-1,p[1])},blk=(s,name)=>{for(let k=-1;k<=1;k++){const d=mk(s);d.setDate(d.getDate()+k);add(d,k?name+' 연휴':name,'s')}};
+    blk(L[0],'설날');add(mk(L[1]),'부처님오신날','ss');blk(L[2],'추석')}
+  list.forEach(h=>{const k=key(h.dt);H.set(k,H.has(k)?H.get(k)+' · '+h.name:h.name)});
+  const count={};list.forEach(h=>{const k=key(h.dt);count[k]=(count[k]||0)+1});
+  const done=new Set();
+  list.forEach(h=>{if(!h.mode)return;const k=key(h.dt),w=h.dt.getDay();
+    if(!(w===0||(h.mode==='ss'&&w===6)||count[k]>1))return;
+    const base=h.name.replace(' 연휴','');if(done.has(base+k))return;done.add(base+k);
+    if(count[k]>1&&w!==0&&!(h.mode==='ss'&&w===6)&&h.mode==='ss'&&!/어린이날/.test(h.name)&&list.some(o=>o!==h&&key(o.dt)===k&&o.mode==='s'))return;
+    const d=new Date(h.dt);do{d.setDate(d.getDate()+1)}while(d.getDay()===0||d.getDay()===6||H.has(key(d)));
+    H.set(key(d),'대체공휴일('+base+')')});
+  return holCache[y]=H;
+}
+function renderCal(){
+  $('calTitle').textContent=S.y+'년 '+(S.m+1)+'월';
+  const due=new Set(inCab('todo').filter(i=>i.due&&!i.done).map(i=>i.due)),today=ymd(new Date());
+  const g=$('cal');g.replaceChildren();DOW.forEach(d=>g.append(el('div','dow',d)));
+  const first=new Date(S.y,S.m,1).getDay(),n=new Date(S.y,S.m+1,0).getDate(),H=holidays(S.y),marks=[];
+  for(let i=0;i<first;i++)g.append(el('div'));
+  for(let d=1;d<=n;d++){const dt=new Date(S.y,S.m,d),k=ymd(dt);
+    const hol=H.get(k)||'',term=solarTerm(S.y,S.m,d);
+    if(hol||term)marks.push({d,hol,term});
+    const b=el('button','d'+(due.has(k)?' has':'')+(k===today?' now':'')+(dt.getDay()===0||hol?' sun':'')+(hol?' hol':'')+(term?' term':''));b.type='button';
+    b.setAttribute('aria-pressed',String(k===S.day));b.setAttribute('aria-label',(S.m+1)+'월 '+d+'일'+(hol?', '+hol:'')+(term?', '+term:'')+(due.has(k)?', 할 일 있음':''));
+    b.append(el('b',null,String(d)));b.onclick=()=>{S.day=k;$('todoDate').value=k;renderCal()};g.append(b)}
+  const p=S.day.split('-').map(Number),sd=new Date(p[0],p[1]-1,p[2]);
+  const sh=holidays(p[0]).get(S.day)||'',st=solarTerm(p[0],p[1]-1,p[2]);
+  $('dayHead').textContent=p[1]+'월 '+p[2]+'일 '+DOW[sd.getDay()]+'요일'+(sh?' · '+sh:'')+(st?' · '+st:'');
+  const ml=$('monthMarks');ml.replaceChildren();
+  marks.forEach(x=>{const li=el('li');li.append(el('b',null,x.d+'일'));if(x.hol)li.append(el('span','h',x.hol));if(x.term)li.append(el('span','t',x.term));ml.append(li)});
+  $('calNote').hidden=!!LUNAR[S.y];
+  const list=inCab('todo').filter(i=>i.due===S.day).sort(todoSort),ul=$('dayList');ul.replaceChildren();
+  if(!list.length)ul.append(el('li','empty','이날 잡힌 일이 없습니다.'));else list.forEach(t=>ul.append(todoRow(t,true)));
+}
+function moveMonth(k){const d=new Date(S.y,S.m+k,1);S.y=d.getFullYear();S.m=d.getMonth();renderCal()}
+$('calPrev').onclick=()=>moveMonth(-1);$('calNext').onclick=()=>moveMonth(1);
+$('todoForm').addEventListener('submit',e=>{e.preventDefault();const v=$('todoText').value.trim();if(!v){$('todoText').focus();return}
+  const due=$('todoDate').value||'';$('todoText').value='';$('todoDate').value='';
+  put({id:uid(),cab:'todo',term:S.term,title:v,due,done:false,ts:Date.now()})});
+let memoTimer=null;
+function saveMemo(){clearTimeout(memoTimer);memoTimer=null;const v=$('memoPad').value,cur=S.items.get('memo-pad');
+  if((cur?cur.text:'')===v){$('memoState').textContent='';return}
+  put({id:'memo-pad',cab:'memo',text:v,ts:Date.now()});$('memoState').textContent='메모를 저장했습니다.'}
+function syncMemo(){const ta=$('memoPad'),it=S.items.get('memo-pad');if(memoTimer||document.activeElement===ta)return;const v=it?it.text||'':'';if(ta.value!==v)ta.value=v}
+$('memoPad').addEventListener('input',()=>{$('memoState').textContent='적는 중…';clearTimeout(memoTimer);memoTimer=setTimeout(saveMemo,800)});
+$('memoPad').addEventListener('blur',()=>{if(memoTimer)saveMemo()});
+function render(){syncMemo();renderTodo();renderCal();renderDrawers();renderList()}
+
+function openViewer(src,name){$('viewerImg').src=src;$('viewerImg').alt=name||'';$('viewerOpen').href=src;$('viewer').hidden=false;$('viewerClose').focus()}
+function closeViewer(){$('viewer').hidden=true;$('viewerImg').removeAttribute('src')}
+$('viewerClose').onclick=closeViewer;
+$('viewer').addEventListener('click',e=>{if(e.target===$('viewer'))closeViewer()});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('viewer').hidden)closeViewer()});
+$('q').addEventListener('input',e=>{S.q=e.target.value;renderList()});
+
+$('addForm').addEventListener('submit',async e=>{
+  e.preventDefault();
+  const title=$('fTitle').value.trim();if(!title){$('fTitle').focus();return}
+  const link=$('fLink').value.trim();
+  if(link&&!safeUrl(link)){$('formMsg').textContent='링크는 https:// 로 시작해야 합니다.';$('fLink').focus();return}
+  const picked=[...($('fFiles').files||[])],files=[],btn=$('saveBtn');
+  btn.disabled=true;
+  try{
+    if(picked.length&&!assets){$('formMsg').textContent='지금은 파일을 올릴 수 없어 글만 넣습니다.'}
+    else for(let i=0;i<picked.length;i++){
+      $('formMsg').textContent='파일 올리는 중… '+(i+1)+' / '+picked.length;
+      const r=await assets.upload(picked[i]);
+      files.push({id:r.id,name:picked[i].name,type:r.contentType||picked[i].type||'',size:r.sizeBytes||picked[i].size||0});
+    }
+  }catch(err){
+    btn.disabled=false;
+    $('formMsg').textContent='파일을 올리지 못했습니다: '+((err&&err.message)||'다시 시도해 주세요.');
+    if(assets)files.forEach(f=>{try{assets.delete(f.id).catch(()=>{})}catch(e){}});
+    return;
+  }
+  put({id:uid(),cab:S.cab,title,cat:$('fCat').value.trim(),link,memo:$('fMemo').value.trim(),files,ts:Date.now()});
+  e.target.reset();btn.disabled=false;
+  if(!(picked.length&&!assets))$('formMsg').textContent='넣었습니다.';
+});
+
+function fromHash(){const h=location.hash.slice(1);if(CABS.some(c=>c.id===h))S.cab=h}
+addEventListener('hashchange',()=>{fromHash();render()});
+fromHash();loadLocal();render();
+
+(async()=>{
+  try{assets=await (window.claude&&window.claude.use?window.claude.use('assets'):null)}catch(e){assets=null}
+  if(!assets)$('fileWrap').hidden=true;
+  setStatus('이 브라우저에만 저장됩니다. · 다른 기기와는 이어지지 않습니다.');
+})();
+</script>
+</body>
+</html>
